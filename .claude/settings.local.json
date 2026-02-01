@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:developer.gameball.co)",
+      "mcp__gameball-docs__lookup-topic",
+      "mcp__gameball-docs__get-api-endpoint",
+      "mcp__gameball-docs__get-doc",
+      "mcp__gameball-docs__list-sections",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx tsc)",
+      "Bash(echo:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm:*)",
+      "Bash(node:*)"
+    ]
+  }
+}
